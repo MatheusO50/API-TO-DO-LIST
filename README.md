@@ -1,9 +1,5 @@
 # API To-Do-List
 > Em desenvolvimento ⏳
- - [✅​] CRUD
- - [❌] Autenticação JWT
- - [❌] Criptografia com bcrypt
- - [❌] Consumindo API
 
 ## 🧰 Tecnologias Utilizadas
 - Linguagem: C#
