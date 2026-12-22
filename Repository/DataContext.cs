@@ -13,7 +13,7 @@ namespace To_Do_List.Repository
 
     }
 
-    public class TaskRepository : IRepository<Task, TaskDto>
+    public class TaskRepository : IRepository<TaskUser, TaskDto>
     {
         private readonly DataContext _context;
         public TaskRepository(DataContext context) { _context = context ;}
@@ -37,7 +37,63 @@ namespace To_Do_List.Repository
                 IsCompleted = item.IsCompleted
             };
         }
+
+        public TaskDto GetItem(long id)
+        {
+            var task = _context.Tasks.Find(id);
+            if(task is null) throw new ArgumentNullException("ERROR!!!Value is NUll!!");
+
+            return new TaskDto
+            {
+                Id = task.Id,
+                Name = task.Name,
+                IsStarted = task.IsStarted,
+                IsEnd = task.IsEnd,
+                IsCompleted = task.IsCompleted
+            };
+        }
+
+        public IEnumerable<TaskDto> GetAll()
+        {
+            return _context.Tasks.Select(x => new TaskDto
+            {
+                Id = x.Id,
+                Name = x.Name,
+                IsStarted = x.IsStarted,
+                IsEnd = x.IsEnd,
+                IsCompleted = x.IsCompleted
+            });
+        }
+
+        public void RemoveItem(long id)
+        {
+            var task = _context.Tasks.Find(id);
+            try
+            {
+                _context.Tasks.Remove(task);
+                _context.SaveChanges();
+            }catch(Exception e)
+            {
+                Console.WriteLine($"ERROR!!!{e}");
+            }
+        }
+
+        public void UpdateItem(TaskDto item)
+        {
+            var task = _context.Tasks.Find(item.Id);
+            task.Name = item.Name;
+            task.IsStarted = item.IsStarted;
+            task.IsEnd = item.IsEnd;
+            task.IsCompleted = item.IsCompleted;
+            try{_context.SaveChanges();}
+            catch(Exception e) {Console.WriteLine(e);}
+        }
             
+        public bool ExistItem(TaskUser item)
+        {
+            if(_context.Tasks.Any(x => x.Id == item.Id)) return true;
+            return false;    
+        }
     }
     
 
