@@ -12,7 +12,6 @@ namespace To_Do_List.Repository
         public DbSet<TaskUser> Tasks { get; set; }
 
     }
-
     public class TaskRepository : IRepository<TaskUser, TaskDto>
     {
         private readonly DataContext _context;
@@ -81,6 +80,7 @@ namespace To_Do_List.Repository
         public void UpdateItem(TaskDto item)
         {
             var task = _context.Tasks.Find(item.Id);
+            if(task is null) throw new ArgumentNullException();
             task.Name = item.Name;
             task.IsStarted = item.IsStarted;
             task.IsEnd = item.IsEnd;

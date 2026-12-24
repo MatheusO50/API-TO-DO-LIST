@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "saLusuPY9SA=",
+  "dgSpecHash": "rOtERTFfya8=",
   "success": true,
-  "projectFilePath": "/home/anonimo/Downloads/API-TO-DO-LIST-main/To_Do_List.csproj",
+  "projectFilePath": "/home/anonimo/Projects/API-TO-DO-LIST/To_Do_List.csproj",
   "expectedPackageFiles": [
     "/home/anonimo/.nuget/packages/bcrypt.net-next/4.2.0/bcrypt.net-next.4.2.0.nupkg.sha512",
     "/home/anonimo/.nuget/packages/humanizer.core/2.14.1/humanizer.core.2.14.1.nupkg.sha512",
@@ -49,16 +49,19 @@
     "/home/anonimo/.nuget/packages/system.composition.runtime/9.0.0/system.composition.runtime.9.0.0.nupkg.sha512",
     "/home/anonimo/.nuget/packages/system.composition.typedparts/9.0.0/system.composition.typedparts.9.0.0.nupkg.sha512",
     "/home/anonimo/.nuget/packages/system.diagnostics.diagnosticsource/11.0.0/system.diagnostics.diagnosticsource.11.0.0.nupkg.sha512",
-    "/home/anonimo/.nuget/packages/system.identitymodel.tokens.jwt/8.22.0/system.identitymodel.tokens.jwt.8.22.0.nupkg.sha512"
+    "/home/anonimo/.nuget/packages/system.identitymodel.tokens.jwt/8.22.0/system.identitymodel.tokens.jwt.8.22.0.nupkg.sha512",
+    "/home/anonimo/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.15/microsoft.aspnetcore.app.ref.10.0.15.nupkg.sha512",
+    "/home/anonimo/.nuget/packages/microsoft.netcore.app.host.linux-x64/10.0.15/microsoft.netcore.app.host.linux-x64.10.0.15.nupkg.sha512",
+    "/home/anonimo/.nuget/packages/microsoft.netcore.app.ref/10.0.15/microsoft.netcore.app.ref.10.0.15.nupkg.sha512"
   ],
   "logs": [
     {
       "code": "NU1903",
       "level": "Warning",
       "message": "Package 'Microsoft.Bcl.Cryptography' 10.0.2 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg",
-      "projectPath": "/home/anonimo/Downloads/API-TO-DO-LIST-main/To_Do_List.csproj",
+      "projectPath": "/home/anonimo/Projects/API-TO-DO-LIST/To_Do_List.csproj",
       "warningLevel": 1,
-      "filePath": "/home/anonimo/Downloads/API-TO-DO-LIST-main/To_Do_List.csproj",
+      "filePath": "/home/anonimo/Projects/API-TO-DO-LIST/To_Do_List.csproj",
       "libraryId": "Microsoft.Bcl.Cryptography",
       "targetGraphs": [
         "net10.0"

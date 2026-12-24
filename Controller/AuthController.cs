@@ -23,7 +23,7 @@ namespace To_Do_List.Controller
         }
 
         [HttpPost("login")]
-        public IActionResult Login(LoginUser user)
+        public ActionResult Login(LoginUser user)
         {
             var Isuser = _dataContext.Users.First(x => x.Name == user.Name);
             if(Isuser is null || !BCrypt.Net.BCrypt.Verify(user.Password,Isuser.Passwordhash)) return Unauthorized("Name or Password invalid!");
